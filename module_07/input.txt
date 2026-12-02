@@ -1,0 +1,7 @@
+6
+maya 12 89
+naema 23 90
+mita 15 80
+rifat 23 78
+sifat 34 78
+tiya 37 90
